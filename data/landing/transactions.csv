@@ -1,0 +1,51 @@
+transaction_id,date,description,amount,category,account,type
+1001,2025-01-05,Monthly Salary Credit,85000.00,Income,HDFC Savings,credit
+1002,2025-01-06,House Rent Payment,22000.00,Rent,HDFC Savings,debit
+1003,2025-01-08,Electricity Bill,2400.00,Utilities,HDFC Savings,debit
+1004,2025-01-10,Supermarket Weekly Shop,3850.00,Food & Groceries,HDFC Savings,debit
+1005,2025-01-12,Petrol Station,3200.00,Transport,ICICI Credit,debit
+1006,2025-01-14,Netflix Subscription,649.00,Entertainment,ICICI Credit,debit
+1007,2025-01-16,Restaurant Dinner,1850.00,Food & Dining,ICICI Credit,debit
+1008,2025-01-18,Gym Membership,2000.00,Health & Fitness,HDFC Savings,debit
+1009,2025-01-20,Amazon Online Shopping,4320.00,Shopping,ICICI Credit,debit
+1010,2025-01-22,Doctor Consultation,800.00,Healthcare,HDFC Savings,debit
+1011,2025-01-24,Metro Monthly Pass,1500.00,Transport,HDFC Savings,debit
+1012,2025-01-26,Mobile Recharge,599.00,Utilities,HDFC Savings,debit
+1013,2025-01-28,Swiggy Food Delivery,650.00,Food & Dining,ICICI Credit,debit
+1014,2025-01-30,Online Course Fee,4999.00,Education,ICICI Credit,debit
+1015,2025-02-05,Monthly Salary Credit,85000.00,Income,HDFC Savings,credit
+1016,2025-02-06,House Rent Payment,22000.00,Rent,HDFC Savings,debit
+1017,2025-02-08,Water & Gas Bill,1200.00,Utilities,HDFC Savings,debit
+1018,2025-02-10,Supermarket Weekly Shop,4100.00,Food & Groceries,HDFC Savings,debit
+1019,2025-02-12,Cab Rides,1800.00,Transport,ICICI Credit,debit
+1020,2025-02-14,Spotify Premium,119.00,Entertainment,ICICI Credit,debit
+1021,2025-02-16,Coffee Shop,380.00,Food & Dining,ICICI Credit,debit
+1022,2025-02-18,Yoga Classes,3000.00,Health & Fitness,HDFC Savings,debit
+1023,2025-02-20,Flipkart Purchase,6750.00,Shopping,ICICI Credit,debit
+1024,2025-02-22,Dentist Visit,1200.00,Healthcare,HDFC Savings,debit
+1025,2025-02-24,Internet Bill,999.00,Utilities,HDFC Savings,debit
+1026,2025-02-27,Freelance Payment Received,18000.00,Income,HDFC Savings,credit
+1027,2025-03-05,Monthly Salary Credit,85000.00,Income,HDFC Savings,credit
+1028,2025-03-06,House Rent Payment,22000.00,Rent,HDFC Savings,debit
+1029,2025-03-08,Electricity Bill,2650.00,Utilities,HDFC Savings,debit
+1030,2025-03-10,Supermarket Weekly Shop,3920.00,Food & Groceries,HDFC Savings,debit
+1031,2025-03-12,Petrol Station,3400.00,Transport,ICICI Credit,debit
+1032,2025-03-14,Movie Tickets,900.00,Entertainment,ICICI Credit,debit
+1033,2025-03-16,Restaurant Lunch,1100.00,Food & Dining,ICICI Credit,debit
+1034,2025-03-18,Gym Membership,2000.00,Health & Fitness,HDFC Savings,debit
+1035,2025-03-20,Amazon Shopping,8900.00,Shopping,ICICI Credit,debit
+1036,2025-03-22,Blood Test,500.00,Healthcare,HDFC Savings,debit
+1037,2025-03-24,Mobile Recharge,599.00,Utilities,HDFC Savings,debit
+1038,2025-03-28,Zomato Food Delivery,780.00,Food & Dining,ICICI Credit,debit
+1039,2025-04-05,Monthly Salary Credit,85000.00,Income,HDFC Savings,credit
+1040,2025-04-06,House Rent Payment,22000.00,Rent,HDFC Savings,debit
+1041,2025-04-08,Water & Gas Bill,950.00,Utilities,HDFC Savings,debit
+1042,2025-04-10,Supermarket Weekly Shop,4250.00,Food & Groceries,HDFC Savings,debit
+1043,2025-04-12,Cab Rides,1200.00,Transport,ICICI Credit,debit
+1044,2025-04-14,Disney+ Hotstar,299.00,Entertainment,ICICI Credit,debit
+1045,2025-04-16,Restaurant Dinner,2400.00,Food & Dining,ICICI Credit,debit
+1046,2025-04-18,Swimming Classes,2500.00,Health & Fitness,HDFC Savings,debit
+1047,2025-04-20,Myntra Fashion,5600.00,Shopping,ICICI Credit,debit
+1048,2025-04-22,Annual Health Checkup,2200.00,Healthcare,HDFC Savings,debit
+1049,2025-04-24,Internet Bill,999.00,Utilities,HDFC Savings,debit
+1050,2025-04-28,Books Purchase,1400.00,Education,ICICI Credit,debit

@@ -1,0 +1,10 @@
+source_schema,source_table,source_column,target_schema,target_table,target_column,transformation_type,transformation_logic
+public,transactions,transaction_id,bronze,financial_expenses,transaction_id,type_conversion,Cast to integer
+public,transactions,date,bronze,financial_expenses,transaction_date,type_conversion,Cast to date format YYYY-MM-DD
+public,transactions,description,bronze,financial_expenses,description,type_conversion,Convert to text format
+public,transactions,amount,bronze,financial_expenses,amount,type_conversion,Cast to float/decimal
+public,transactions,category,bronze,financial_expenses,category,type_conversion,Convert to text format
+public,transactions,account,bronze,financial_expenses,account,type_conversion,Convert to text format
+public,transactions,type,bronze,financial_expenses,type,type_conversion,Convert to text format
+public,transactions,NULL,bronze,financial_expenses,_load_timestamp,add_constant,Current timestamp
+public,transactions,NULL,bronze,financial_expenses,_source_file,add_constant,C:\Users\shashantiwari\Desktop\Accelrate with AI training\Fin_Expenses\data\landing\transactions.csv

@@ -1,0 +1,118 @@
+{
+  "files": [
+    "C:\\Users\\shashantiwari\\Desktop\\Accelrate with AI training\\Fin_Expenses\\data\\landing\\transactions.csv"
+  ],
+  "datasets": {
+    "transactions": {
+      "file": "C:\\Users\\shashantiwari\\Desktop\\Accelrate with AI training\\Fin_Expenses\\data\\landing\\transactions.csv",
+      "shape": {
+        "rows": 50,
+        "columns": 7
+      },
+      "columns": {
+        "transaction_id": {
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 50,
+          "min": 1001.0,
+          "max": 1050.0,
+          "mean": 1025.5
+        },
+        "date": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 50,
+          "sample_values": [
+            "2025-01-05",
+            "2025-01-06",
+            "2025-01-08",
+            "2025-01-10",
+            "2025-01-12"
+          ]
+        },
+        "description": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 33,
+          "sample_values": [
+            "Monthly Salary Credit",
+            "House Rent Payment",
+            "Electricity Bill",
+            "Supermarket Weekly Shop",
+            "Petrol Station"
+          ]
+        },
+        "amount": {
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 38,
+          "min": 119.0,
+          "max": 85000.0,
+          "mean": 10778.24
+        },
+        "category": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 11,
+          "sample_values": [
+            "Income",
+            "Rent",
+            "Utilities",
+            "Food & Groceries",
+            "Transport"
+          ]
+        },
+        "account": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 2,
+          "sample_values": [
+            "HDFC Savings",
+            "HDFC Savings",
+            "HDFC Savings",
+            "HDFC Savings",
+            "ICICI Credit"
+          ]
+        },
+        "type": {
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "unique_count": 2,
+          "sample_values": [
+            "credit",
+            "debit",
+            "debit",
+            "debit",
+            "debit"
+          ]
+        }
+      }
+    }
+  },
+  "analysis": {
+    "semantic_meanings": {
+      "transactions": {
+        "transaction_id": "unique transaction identifier",
+        "date": "transaction date",
+        "description": "transaction description",
+        "amount": "transaction amount",
+        "category": "transaction category",
+        "account": "account name",
+        "type": "transaction type"
+      }
+    },
+    "join_keys": [],
+    "quality_notes": [
+      "no null values found",
+      "consistent date format",
+      "consistent account naming convention"
+    ]
+  }
+}
